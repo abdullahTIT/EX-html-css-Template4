@@ -1,0 +1,386 @@
+:root {
+    --blue-color: #0075ff;
+    --blue-alt-color: #0d69d5;
+    --orange-color: #f59e0b;
+    --green-color: #22c55e;
+    --red-color: #f44336;
+    --grey-color: #888;
+
+
+}
+
+
+
+
+.d-flex {
+    display: flex;
+}
+
+.f-d-c {
+    flex-direction: column;
+}
+
+@media (max-width:767px) {
+    .flex-center-mobile {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+.f-1 {
+    flex: 1;
+}
+
+.d-grid {
+    display: grid;
+}
+
+.d-block {
+    display: block;
+}
+
+.f-wrap {
+    flex-wrap: wrap;
+}
+
+.p-5 {
+    padding: 5px;
+}
+
+.p-10 {
+    padding: 10px;
+}
+
+.p-15 {
+    padding: 15px;
+}
+
+.p-20 {
+    padding: 20px;
+}
+
+.p-40 {
+    padding: 40px;
+}
+
+.pt-10 {
+    padding-top: 10px;
+}
+
+.pt-15 {
+    padding-top: 15px;
+}
+
+.pb-15 {
+    padding-bottom: 15px;
+}
+
+.m-10 {
+    margin: 10px;
+}
+
+.m-l-au {
+    margin: 0 auto;
+}
+
+.m--au {
+    margin: auto;
+}
+
+.m-20 {
+    margin: 20px;
+}
+
+.mt-0 {
+    margin: 0;
+}
+
+
+
+.mt-5 {
+    margin-top: 5px;
+}
+
+.mt-10 {
+    margin-top: 10px;
+}
+
+.mt-15 {
+    margin-top: 15px;
+}
+
+.mt-20 {
+    margin-top: 20px;
+}
+
+.mb-0 {
+    margin-bottom: 0;
+}
+
+.mb-5 {
+    margin-bottom: 5px;
+}
+
+.mb-10 {
+    margin-bottom: 10px;
+}
+
+.mb-15 {
+    margin-bottom: 15px;
+}
+
+.mb-20 {
+    margin-bottom: 20px;
+}
+
+.mr-10 {
+    margin-right: 10px;
+}
+
+.mr-15 {
+    margin-right: 15px;
+}
+
+.mr-20 {
+    margin-right: 20px;
+}
+
+.ml-10 {
+    margin-left: 10px;
+
+}
+
+.ml-15 {
+    margin-left: 15px;
+    margin-left: 15px;
+
+}
+
+.ml-20 {
+    margin-left: 20px;
+
+}
+
+.bg-white {
+    background-color: white;
+}
+
+.bg-grey {
+    background-color: var(--grey-color);
+}
+
+.bg-eee {
+    background-color: #eee;
+}
+
+.bg-blue {
+    background-color: var(--blue-color);
+}
+
+.bg-orange {
+    background-color: var(--orange-color);
+}
+
+.bg-green {
+    background-color: var(--green-color);
+}
+
+.bg-red {
+    background-color: var(--red-color);
+}
+
+.bg-ccc {
+    background-color: #ccc;
+}
+
+.w-full {
+    width: 100%;
+}
+
+.w-50 {
+    width: 50%;
+}
+
+.w-100 {
+    width: 100px;
+}
+
+.rad-half {
+    border-radius: 50%;
+}
+
+.d-fixed {
+    display: fixed;
+}
+
+.h-100 {
+    height: 100px;
+}
+
+.h-100h {
+    height: 100vh;
+}
+
+.w-fit {
+    width: fit-content;
+}
+
+@media (max-width: 767px) {
+    .w-full-moblie {
+        width: 100%;
+    }
+
+}
+
+.h-full {
+    height: 100%;
+}
+
+.p-relative {
+    position: relative;
+}
+
+.p-absolute {
+    position: absolute;
+}
+
+.txt-c {
+    text-align: center;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.fs-13 {
+    font-size: 13px;
+}
+
+.fs-14 {
+    font-size: 14px;
+}
+
+.fs-15 {
+    font-size: 15px;
+}
+
+.fs-15 {
+    font-size: 16px;
+}
+
+.fs-20 {
+    font-size: 20px;
+}
+
+.fs-25 {
+    font-size: 25px;
+}
+
+
+.c-black {
+    color: black;
+}
+
+.fw-bold {
+    font-weight: bold;
+}
+
+.c-blue {
+    color: var(--blue-color);
+}
+
+.c-orange {
+    color: var(--orange-color);
+}
+
+.c-green {
+    color: var(--green-color);
+}
+
+.c-grey {
+    color: var(--grey-color);
+}
+
+.c-red {
+    color: var(--red-color);
+}
+
+.b-none {
+    border: none;
+}
+
+.b-ccc {
+    border: 1px solid #ccc;
+}
+
+.bb-eee {
+    border-bottom: 1px solid #eee;
+}
+
+.border-eee {
+    border: 1px solid #eee;
+}
+
+.rad-6 {
+    border-radius: 6px;
+}
+
+.rad-10 {
+    border-radius: 10px;
+}
+
+/* start com */
+
+.between-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.center-flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gap-20 {
+    gap: 20px;
+}
+
+
+
+@media (max-width: 767px) {
+    .txt-c-mobile {
+        text-align: center;
+    }
+}
+
+@media (max-width: 767px) {
+    .block-mobile {
+        display: block;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .hide-mobile {
+        display: none;
+    }
+}
+
+.m-0 {
+    margin: 0;
+}
+
+
+.c-white {
+    color: white;
+}
+
+
+
+.btn-shape {
+    padding: 4px 10px;
+    border-radius: 4px;
+}
